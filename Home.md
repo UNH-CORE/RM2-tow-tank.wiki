@@ -11,8 +11,8 @@
      2. Right click on the Windows Explorer background and select `Git Bash`. This will open up a terminal window. 
      3. Enter `git clone https://github.com/UNH-CORE/RM2-tow-tank.git`. Note that right-clicking in the terminal window will paste from the clipboard. Git will download all the files and put them in the `RM2-tow-tank` folder. 
   4. Optional: Create your own branch. This will be your own version of the files that you can work on, and save new versions of, without changing the master branch. Name the branch after yourself or a feature you're working on, e.g., `git checkout -b john`. This will create a new branch named `john`. 
-  5. Edit some file(s). Make a change or set of changes that address one particular addition or issue you are trying to fix. 
+  5. Edit some file(s). Make a change or set of changes that address one particular addition or issue you are trying to fix. For example, you could add a paragraph to `Documents/Test plan/testplan.tex` describing how measurement uncertainty will be calculated. 
   6. Take a look at the changed files by executing `git status`, then use `git diff` to show the lines in each file that changed. 
-  7. If everything looks right, add the files to a commit and give it a message describing the changes: `git commit -am "Add paragraph about turbine performance measurement uncertainty"
+  7. If everything looks right, add the files to a commit and give it a message describing the changes: `git commit -am "Add paragraph about turbine performance measurement uncertainty"`
   8. Upload, or push the commit back to GitHub. If you created your own branch, use `git push -u origin john` (replacing `john` with your branch name of course). If you're working on the master branch, use `git push -u origin master`. Note that the `-u` tells Git that you always want to push to that particular branch, so in the future you can just type `git push`. 
   9. Repeat steps 5--8 until you have nothing more to change.  
