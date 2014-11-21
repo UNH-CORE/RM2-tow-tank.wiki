@@ -1,5 +1,6 @@
 # How to work on this project (on Windows)
 
+## As a collaborator (read/write access)
   1. Get Git. You can either download [Git for Windows](http://git-scm.com/download/win) (recommended) or
      [GitHub for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe). 
   2. Set up Git. 
@@ -15,4 +16,5 @@
   6. Take a look at the changed files by executing `git status`, then use `git diff` to show the lines in each file that changed. 
   7. If everything looks right, add the files to a commit and give it a message describing the changes: `git commit -am "Add paragraph about turbine performance measurement uncertainty"`
   8. Upload, or push the commit back to GitHub. If you created your own branch, use `git push -u origin john` (replacing `john` with your branch name of course). If you're working on the master branch, use `git push -u origin master`. Note that the `-u` tells Git that you always want to push to that particular branch, so in the future you can just type `git push`. 
-  9. Repeat steps 5--8 until you have nothing more to change.  
+  9. Repeat steps 5--8 until you have nothing more to change.
+  10. If you created your own branch, create or comment on an issue in the [issue tracker](https://github.com/UNH-CORE/RM2-tow-tank/issues) suggesting that your changes get merged into the master branch.  
