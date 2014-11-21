@@ -6,7 +6,7 @@
      1. Open the Windows start menu, type `Git Bash` and press enter. A terminal window will appear.
      2. Tell Git your name by executing `git config --global user.name "John Smith"` 
      3. Set your email address `git config --global user.email "john.smith@aol.com"`
-  3. Obtain, or clone, a local version of the RM2-tow-tank repository. 
+  3. Download, or clone, a local version of the RM2-tow-tank repository. 
      1. Open Windows Explorer and navigate to a directory you'd like the `RM2-tow-tank` folder to live, e.g. `My Documents/Experiments`
      2. Right click on the Windows Explorer background and select `Git Bash`. This will open up a terminal window. 
      3. Enter `git clone https://github.com/UNH-CORE/RM2-tow-tank.git`. Note that right-clicking in the terminal window will paste from the clipboard. Git will download all the files and put them in the `RM2-tow-tank` folder. 
