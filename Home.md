@@ -18,3 +18,9 @@
   8. Upload, or push the commit back to GitHub. If you created your own branch, use `git push -u origin john` (replacing `john` with your branch name of course). If you're working on the master branch, use `git push -u origin master`. Note that the `-u` tells Git that you always want to push to that particular branch, so in the future you can just type `git push`. 
   9. Repeat steps 5--8 until you have nothing more to change.
   10. If you created your own branch, create or comment on an issue in the [issue tracker](https://github.com/UNH-CORE/RM2-tow-tank/issues) suggesting that your changes get merged into the master branch. You can find the ID of your commit by looking at the [list on GitHub](https://github.com/UNH-CORE/RM2-tow-tank/commits), or typing `git log` in the working directory.
+
+## Why do it this way?
+
+With Git, everyone on the project can work in parallel, pulling (`git pull`) in and merging changes at any point in time. There's no need to stop and wait for people to finish their contributions, email large files back and forth, and try to keep track of version numbers.
+
+![](http://software-carpentry.org/v5/novice/git/img/phd101212s.gif)
