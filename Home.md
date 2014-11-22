@@ -18,9 +18,10 @@
   8. Upload, or push the commit back to GitHub. If you created your own branch, use `git push -u origin john` (replacing `john` with your branch name of course). If you're working on the master branch, use `git push -u origin master`. Note that the `-u` tells Git that you always want to push to that particular branch, so in the future you can just type `git push`. 
   9. Repeat steps 5--8 until you have nothing more to change.
   10. If you created your own branch, create or comment on an issue in the [issue tracker](https://github.com/UNH-CORE/RM2-tow-tank/issues) suggesting that your changes get merged into the master branch. You can find the ID of your commit by looking at the [list on GitHub](https://github.com/UNH-CORE/RM2-tow-tank/commits), or typing `git log` in the working directory.
+  11. Each time you start working it's a good idea to pull in any updates from the repo. Open up the Git Bash in your local working directory and execute `git pull`. All changes will be downloaded and merged with your local set of files. In the rare occasion there is a conflict, i.e., a line that has been changed in both versions, Git will notify you and mark the lines in the file. Open the file, edit the lines appropriately, commit, then push back up (steps 5--8 above).
 
 ## Why do it this way?
 
-With Git, everyone on the project can work in parallel, pulling (`git pull`) in and merging changes at any point in time. There's no need to stop and wait for people to finish their contributions, email large files back and forth, and try to keep track of version numbers.
+With Git, everyone on the project can work in parallel, pulling in and merging changes at any point in time. There's no need to stop and wait for people to finish their contributions, email large files back and forth, and try to keep track of version numbers.
 
 ![](http://software-carpentry.org/v5/novice/git/img/phd101212s.gif)
