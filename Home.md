@@ -2,6 +2,12 @@
 
 ## As a collaborator (read/write access)
 
+### The easy (but less powerful) way
+
+Edit a file directly on GitHub by clicking the edit icon, highlighted below. When submitting, please fill in the "Commit changes" form at the bottom. To edit the test plan document, edit [Documents/Test plan/testplan.tex](https://github.com/UNH-CORE/RM2-tow-tank/blob/master/Documents/Test%20plan/testplan.tex). 
+
+![](https://lh3.googleusercontent.com/-KE5uFUggTME/VHOLVG-YspI/AAAAAAAASRY/cPi_V8c8XWM/w760-h397-no/github_edit.PNG)
+
 ### The hard (but more powerful) way
   1. Get Git. You can either download [Git for Windows](http://git-scm.com/download/win) (recommended) or
      [GitHub for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe). 
@@ -22,13 +28,7 @@
   10. If you created your own branch, create or comment on an issue in the [issue tracker](https://github.com/UNH-CORE/RM2-tow-tank/issues) suggesting that your changes get merged into the master branch. You can find the ID of your commit by looking at the [list on GitHub](https://github.com/UNH-CORE/RM2-tow-tank/commits), or typing `git log` in the working directory.
   11. Each time you start working it's a good idea to pull in any updates from the repo. Open up the Git Bash in your local working directory and execute `git pull`. All changes will be downloaded and merged with your local set of files. In the rare occasion there is a conflict, i.e., a line that has been changed in both versions, Git will notify you and mark the lines in the file. Open the file, edit the lines appropriately, commit, then push back up (steps 5--8 above).
 
-### The easy (but less powerful) way
-
-Edit a file directly on GitHub by clicking the edit icon, highlighted below. When submitting, please fill in the "Commit changes" form at the bottom. 
-
-![](https://lh3.googleusercontent.com/-KE5uFUggTME/VHOLVG-YspI/AAAAAAAASRY/cPi_V8c8XWM/w760-h397-no/github_edit.PNG)
-
-## Why do it this way?
+## Why this workflow?
 
 With Git, everyone on the project can work in parallel, pulling in and merging changes at any point in time. There's no need to stop and wait for people to finish their contributions, email large files back and forth, and try to keep track of version numbers. Git is like Word's "Track Changes" on steroids. Unfortunately it also comes with a little more training overhead, but this is generally worth it. 
 
