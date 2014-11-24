@@ -1,6 +1,6 @@
-# How to work on this project (on Windows)
+# How to work on this project
 
-## As a collaborator (read/write access)
+## As a collaborator
 
 ### The easy (but less powerful) way
 
@@ -8,7 +8,7 @@ Edit a file directly on GitHub by clicking the edit icon, highlighted below. Whe
 
 ![](https://lh3.googleusercontent.com/-KE5uFUggTME/VHOLVG-YspI/AAAAAAAASRY/cPi_V8c8XWM/w760-h397-no/github_edit.PNG)
 
-### The hard (but more powerful) way
+### The hard (but more powerful) way (on Windows)
   1. Get Git. You can either download [Git for Windows](http://git-scm.com/download/win) (recommended) or
      [GitHub for Windows](https://github-windows.s3.amazonaws.com/GitHubSetup.exe). 
   2. Set up Git. 
