@@ -22,6 +22,6 @@
 
 ## Why do it this way?
 
-With Git, everyone on the project can work in parallel, pulling in and merging changes at any point in time. There's no need to stop and wait for people to finish their contributions, email large files back and forth, and try to keep track of version numbers.
+With Git, everyone on the project can work in parallel, pulling in and merging changes at any point in time. There's no need to stop and wait for people to finish their contributions, email large files back and forth, and try to keep track of version numbers. Git is like Word's "Track Changes" on steroids. Unfortunately it also comes with a little more training overhead, but this is generally worth it. 
 
 ![](http://software-carpentry.org/v5/novice/git/img/phd101212s.gif)
