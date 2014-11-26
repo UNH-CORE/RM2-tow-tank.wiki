@@ -15,10 +15,11 @@ Edit a file directly on GitHub by clicking the edit icon, highlighted below. Whe
      1. Open the Windows start menu, type `Git Bash` and press enter. A terminal window will appear.
      2. Tell Git your name by executing `git config --global user.name "John Smith"` 
      3. Set your email address `git config --global user.email "john.smith@aol.com"`
+     4. Optional (possibly necessary at Sandia): [Set up SSH access](https://help.github.com/articles/generating-ssh-keys/). Note that this is not necessary if using the Windows GitHub app. 
   3. Download, or clone, a local version of the RM2-tow-tank repository. 
      1. Open Windows Explorer and navigate to a directory you'd like the `RM2-tow-tank` folder to live, e.g. `My Documents/Experiments`
      2. Right click on the Windows Explorer background and select `Git Bash`. This will open up a terminal window. 
-     3. Enter `git clone https://github.com/UNH-CORE/RM2-tow-tank.git`. Note that right-clicking in the terminal window will paste from the clipboard. Git will download all the files and put them in the `RM2-tow-tank` folder. 
+     3. If you didn't set up an SSH key (this may not won't work at Sandia, so see step 2.iv above), enter `git clone https://github.com/UNH-CORE/RM2-tow-tank.git` or if you setup SSH access `git clone git@github.com:UNH-CORE/RM2-tow-tank.git`. Note that right-clicking in the terminal window will paste from the clipboard. Git will download all the files and put them in the `RM2-tow-tank` folder. 
   4. Optional: Create your own branch. This will be your own version of the files that you can work on, and save new versions of, without changing the master branch. Name the branch after yourself or a feature you're working on, e.g., `git checkout -b john`. This will create a new branch named `john`. 
   5. Edit some file(s). Make a change or set of changes that address one particular addition or issue you are trying to fix. For example, you could add a paragraph to `Documents/Test plan/testplan.tex` describing how measurement uncertainty will be calculated. 
   6. Take a look at the changed files by executing `git status`, then use `git diff` to show the lines in each file that changed. 
