@@ -6,7 +6,7 @@
 
 The easiest way to change a file in the repository is to edit online at GitHub. If you'd like to edit the files locally, e.g., if you'd like to use your favorite LaTeX editor, skip to the next section. 
 
-Edit a file directly on GitHub by clicking the edit icon, circled below. When submitting, please fill in the "Commit changes" form at the bottom. To edit the test plan document, edit [Documents/Test plan/testplan.tex](https://github.com/UNH-CORE/RM2-tow-tank/blob/master/Documents/Test%20plan/testplan.tex). 
+Edit a file directly on GitHub by clicking the edit icon, circled below. When submitting, please fill in the "Commit changes" form at the bottom, summarizing the change and its purpose. To edit the test plan document, edit [Documents/Test plan/testplan.tex](https://github.com/UNH-CORE/RM2-tow-tank/blob/master/Documents/Test%20plan/testplan.tex). 
 
 ![](https://lh3.googleusercontent.com/-KE5uFUggTME/VHOLVG-YspI/AAAAAAAASRY/cPi_V8c8XWM/w760-h397-no/github_edit.PNG)
 
