@@ -17,7 +17,8 @@ git push origin bob
 # Checkout the master branch, which won't have his edits
 git checkout master
 
-# Look at the difference between the two branches (could have went on GitHub if we pushed to the bob branch earlier)
+# Look at the difference between the two branches 
+# (could have went on GitHub if we pushed to the bob branch earlier)
 git diff bob
 
 # Merge the changes from the bob branch to master
