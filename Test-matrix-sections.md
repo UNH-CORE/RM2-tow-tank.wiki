@@ -11,4 +11,4 @@
 | `Strut-torque` | Measuring torque from NACA 0021 struts (no towint). |
 | `Tare-drag` | Drag on the turbine mounting frame with the turbine removed. |
 | `Tare-torque` | Measurements of friction torque in shaft bearings. |
-| `Wake-{speed}-{z/H}` | Cross-stream wake profile at 3.1 tip speed ratio, `{speed}` m/s tow speed, and `{z/H}` vertical location. |
+| `Wake-{speed}-{z/H}` | Cross-stream wake profile at 1 m downstream (x/D = 0.93), 3.1 tip speed ratio, `{speed}` m/s tow speed, and `{z/H}` vertical location. |
