@@ -1,6 +1,6 @@
 | Name | Description |
 |------|-------------|
-| `Perf-{speed}` | Performance curve at `{speed}` m/s tow speed. |
+| `Perf-{speed}` | Performance curve at `{speed}` m/s tow speed, performed for (0.4, 0.6, 0.8, 1.0, 1.2) m/s. |
 | `Perf-{speed}-b` | Second performance curve at `{speed}` m/s. |
 | `Perf-1.0-covers` | Performance curve at 1.0 m/s tow speed with cylindrical strut covers. |
 | `Perf-1.0-no-blades-covers` | Performance curve at 1.0 m/s with no blades and cylindrical strut covers. |
