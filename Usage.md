@@ -2,10 +2,16 @@ This page describes how to use the RM2 dataset using its Python package.
 
 ## Getting started
 
-See `README.md` for necessary dependencies.
+See [`README.md`](https://github.com/UNH-CORE/RM2-tow-tank) for necessary software dependencies.
 
 
 ## Downloading (cloning) to local machine
+
+The experiment repository ("repo") may be cloned via [Git](http://git-scm.com) with
+
+    git clone https://github.com/UNH-CORE/RM2-tow-tank.git
+
+or downloaded as a ZIP file from https://github.com/UNH-CORE/RM2-tow-tank/archive/master.zip. The benefit of using Git is that all changes to the processed data or code can be pulled in automatically with `git pull origin master`, without having to re-download and unzip the entire repository.
 
 
 ## Generating figures
@@ -37,7 +43,16 @@ cp = run.cp
 
 ## Contributing
 
+Upgrades and bug fixes can be submitted via pull request on GitHub. The steps to submitting a pull request are:
+
+1. Fork the experiment repo using the button on the GitHub website: ![fork](https://github-images.s3.amazonaws.com/enterprise/11.10.340/user/assets/images/help/repository/fork_button.jpg)
+2. Clone the forked repo locally.
+3. Checkout a new branch with a name representing the proposed change, e.g., `git checkout -b analyze-new-thing`.
+4. Commit some changes and push them up to the new branch on GitHub.
+5. Visit the forked repo on GitHub, and click the "pull request" button. In the form, describe the proposed changes.
+6. The repository maintainers will review the pull request, and suggest modifications if necessary. The pull request can be automatically updated by pushing up to the appropriate branch.
+
 
 ## Issues, bugs, feature requests
 
-Use the integrated issue tracker on GitHub: https://github.com/UNH-CORE/RM2-tow-tank/issues
+Use the integrated issue tracker on GitHub: https://github.com/UNH-CORE/RM2-tow-tank/issues. This issue tracker also serves as a public forum for discussing the results and ideas for new analyses.
