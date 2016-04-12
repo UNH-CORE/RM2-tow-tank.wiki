@@ -1,12 +1,10 @@
-## Data processing/plotting software environment
+Welcome to the wiki for the 1:6 scale model RM2 experiments performed with the [UNH-CORE turbine test bed](https://github.com/UNH-CORE/turbine-test-bed/wiki). See the [README.md](https://github.com/UNH-CORE/RM2-tow-tank) for installing necessary dependencies and getting started, then see [[Usage]].
 
-* Git (http://git-scm.com/)
-* Anaconda Python distribution (free and cross-platform, http://continuum.io/downloads)
-* Install additional requirements by moving into project directory and executing `pip install -r requirements.txt`. 
 
 ## Questions this data may answer
 
 * Can the effects of strut drag be simply superimposed upon the blade loads, or is there some interaction?
+
 
 ## Ideas for new analyses
 
