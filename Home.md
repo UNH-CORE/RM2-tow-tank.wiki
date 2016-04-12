@@ -25,9 +25,38 @@ To generate and save all figures without opening them in new windows, execute
     python plot.py --all --save --no-show
 
 
+### Generating figures for a different project
+
+The `plotting` module inside the experiment's `pyrm2tt` Python package can be used to generate plots elsewhere, e.g., if running in a Jupyter Notebook. In the example below, the performance coefficient curve is plotted at a tow speed of 1.0 m/s.
+
+```python
+import os
+
+# Define some paths
+notebook_dir = "C:/Users/Frank/Notebooks/RM2-numerical-modeling"
+rm2_dir = "C:/Users/Frank/Experiments/RM2-tow-tank"
+
+# Move into the experiment directory
+os.chdir(rm2_dir)
+
+# Import the experiment's plotting module
+import pyrm2tt.plotting
+
+# Create an instance of a performance curve object and plot C_P
+pc = pyrm2tt.plotting.PerfCurve(tow_speed=1.0)
+pc.plotcp(marker="o")
+
+# Move back into the notebook directory
+os.chdir(notebook_dir)
+
+# View the performance curve C_P data as a table
+print(pc.df.mean_cp)
+```
+
+
 ## Working with the data
 
-The experiment repo includes all the code used to process and visualize the data inside of a Python package called `pyrm2tt`, which contains `processing` and `plotting` modules. The best way to figure out how these work is to look at the functions called in the top level `plot.py` and `process.py` scripts. Inside the `pyrm2tt.processing` module there is a `Run` class, the encapsulates the data from an individual tow, and includes all the methods used to load the raw data, extract the quasi-steady duration, compute statistics, etc.
+The experiment repo includes all the code used to process and visualize the data inside of a Python package called `pyrm2tt`, which contains `processing` and `plotting` modules. The best way to figure out how these work is to look at the functions called in the top level `plot.py` and `process.py` scripts. Inside the `pyrm2tt.processing` module there is a `Run` class, the encapsulates the data from an individual tow, and includes all the methods used to load the raw data, extract the quasi-steady duration, compute statistics, etc. Note that to import and use the Python package, you must be running inside the experiment root directory.
 
 
 ### Examples
