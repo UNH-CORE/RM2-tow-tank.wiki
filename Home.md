@@ -56,7 +56,7 @@ print(pc.df.mean_cp)
 
 ## Working with the data
 
-The experiment repo includes all the code used to process and visualize the data inside of a Python package called `pyrm2tt`, which contains `processing` and `plotting` modules. The best way to figure out how these work is to look at the functions called in the top level `plot.py` and `process.py` scripts. Inside the `pyrm2tt.processing` module there is a `Run` class, the encapsulates the data from an individual tow, and includes all the methods used to load the raw data, extract the quasi-steady duration, compute statistics, etc. Note that to import and use the Python package, you must be running inside the experiment root directory.
+The experiment repo includes all the code used to process and visualize the data inside of a Python package called `pyrm2tt`, which contains `processing` and `plotting` modules. The best way to figure out how these work is to look at the functions called in the top level `plot.py` and `process.py` scripts. Inside the `pyrm2tt.processing` module there is a `Run` class, which encapsulates the data from an individual tow, and includes all the methods used to load the raw data, extract the quasi-steady duration, compute statistics, etc. Note that to import and use the Python package, you must be running inside the experiment root directory.
 
 
 ### Examples
