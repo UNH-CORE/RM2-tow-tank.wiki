@@ -83,7 +83,7 @@ Upgrades and bug fixes can be submitted via pull request on GitHub. The steps to
 6. The repository maintainers will review the pull request, and suggest modifications if necessary. The pull request can be automatically updated by pushing up to the appropriate branch.
 
 
-## Issues, bugs, feature requests
+## Issues, feature requests, and questions
 
-Use the integrated issue tracker on GitHub: https://github.com/UNH-CORE/RM2-tow-tank/issues. This issue tracker also serves as a public forum for discussing the results and ideas for new analyses.
+To report issues, suggest enhancements, or even to simply ask questions, use the project's issue tracker on GitHub: https://github.com/UNH-CORE/RM2-tow-tank/issues. This issue tracker also serves as a public forum for discussing the results and ideas for new analyses.
 
