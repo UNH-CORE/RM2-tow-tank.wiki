@@ -3,7 +3,7 @@ Welcome to the wiki for the 1:6 scale model RM2 experiments performed with the [
 
 ## Getting started
 
-See [`README.md`](https://github.com/UNH-CORE/RM2-tow-tank) for necessary software dependencies.
+See the experimental repository's [`README.md`](https://github.com/UNH-CORE/RM2-tow-tank) for necessary software dependencies and how to install these.
 
 
 ## Downloading (cloning) to local machine
