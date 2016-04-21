@@ -27,7 +27,7 @@ To generate and save all figures without opening them in new windows, execute
 
 ### Generating figures for a different project
 
-The `plotting` module inside the experiment's `pyrm2tt` Python package can be used to generate plots elsewhere, e.g., if running in a Jupyter Notebook. In the example below, the performance coefficient curve is plotted at a tow speed of 1.0 m/s.
+The `plotting` module inside the experiment's `pyrm2tt` Python package can be used to generate plots elsewhere, e.g., if running in a Jupyter Notebook, IPython shell, or Jupyter Qt Console. In the example below, the performance coefficient curve is plotted at a tow speed of 1.0 m/s, with the assumption that the user is working in a different directory (`notebook_dir`).
 
 ```python
 import os
