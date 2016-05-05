@@ -77,7 +77,12 @@ Upgrades and bug fixes can be submitted via pull request on GitHub. The steps to
 
 1. Fork the experiment repo using the button on the GitHub website: ![fork](https://github-images.s3.amazonaws.com/enterprise/11.10.340/user/assets/images/help/repository/fork_button.jpg)
 2. Clone the forked repo locally.
-3. Checkout a new branch with a name representing the proposed change, e.g., `git checkout -b analyze-new-thing`.
+3. Checkout a new branch with a name representing the proposed change, e.g., 
+    
+    ```
+    git checkout -b analyze-new-thing
+    ```
+
 4. Commit some changes and push them up to the new branch on GitHub.
 5. Visit the forked repo on GitHub, and click the "pull request" button. In the form, describe the proposed changes.
 6. The repository maintainers will review the pull request, and suggest modifications if necessary. The pull request can be automatically updated by pushing up to the appropriate branch.
