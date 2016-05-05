@@ -12,7 +12,7 @@ The experiment repository ("repo") may be cloned via [Git](http://git-scm.com) w
 
     git clone https://github.com/UNH-CORE/RM2-tow-tank.git
 
-or downloaded as a ZIP file from https://github.com/UNH-CORE/RM2-tow-tank/archive/master.zip. The benefit of using Git is that all changes to the processed data or code can be pulled in automatically with `git pull origin master`, without having to re-download and unzip the entire repository.
+or downloaded as a [ZIP file from GitHub](https://github.com/UNH-CORE/RM2-tow-tank/archive/master.zip). The benefit of using Git is that all changes to the processed data or code can be pulled in automatically with `git pull origin master`, without having to re-download and unzip the entire repository.
 
 
 ## Generating figures
@@ -85,5 +85,5 @@ Upgrades and bug fixes can be submitted via pull request on GitHub. The steps to
 
 ## Issues, feature requests, and questions
 
-To report issues, suggest enhancements, or even to simply ask questions, use the project's issue tracker on GitHub: https://github.com/UNH-CORE/RM2-tow-tank/issues. This issue tracker also serves as a public forum for discussing the results and ideas for new analyses.
+To report issues, suggest enhancements, or even to simply ask questions, use the project's [issue tracker on GitHub](https://github.com/UNH-CORE/RM2-tow-tank/issues). This issue tracker also serves as a public forum for discussing the results and ideas for new analyses.
 
