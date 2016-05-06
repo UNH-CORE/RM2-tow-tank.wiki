@@ -75,7 +75,7 @@ cp = run.cp
 
 Upgrades and bug fixes can be submitted via pull request on GitHub. The steps to submitting a pull request are:
 
-1. Fork the experiment repo using the button on the GitHub website: ![fork](https://github-images.s3.amazonaws.com/enterprise/11.10.340/user/assets/images/help/repository/fork_button.jpg)
+1. Fork the experiment repo using the button on the GitHub website.
 2. Clone the forked repo locally.
 3. Checkout a new branch with a name representing the proposed change, e.g., 
     
